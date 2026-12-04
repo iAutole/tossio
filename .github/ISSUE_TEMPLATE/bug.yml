@@ -1,0 +1,22 @@
+name: Ошибка / Bug
+description: Что-то не работает или выглядит не так
+title: "[Ошибка] "
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: Что случилось? / What happened?
+      description: Что ты делал и что увидел. Можно перетащить сюда снимок экрана.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Версия Tossio / Version
+      description: Настройки, в самом низу
+      placeholder: "0.1.1"
+    validations:
+      required: true
+  - type: markdown
+    attributes:
+      value: Сообщение видят все. Не пиши сюда пароли и личные данные.

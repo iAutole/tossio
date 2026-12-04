@@ -1,0 +1,21 @@
+name: Отзыв или идея / Feedback
+description: Что понравилось, что нет, чего не хватает
+title: "[Отзыв] "
+body:
+  - type: dropdown
+    id: score
+    attributes:
+      label: Оценка / Rating
+      options: ["Без оценки / No rating", "5, отлично", "4, хорошо", "3, нормально", "2, плохо", "1, ужасно"]
+      default: 0
+  - type: textarea
+    id: good
+    attributes:
+      label: Что понравилось? / What do you like?
+  - type: textarea
+    id: bad
+    attributes:
+      label: Что убрать, исправить или добавить? / What should change?
+  - type: markdown
+    attributes:
+      value: Отзыв видят все. Не пиши сюда пароли и личные данные.
